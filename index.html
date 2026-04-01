@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Readify</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="navbar">
+        <h1 class="Title">Readify</h1>
+    </div>
+
+    <div class="container">
+        <div class="book-container">
+            <h2>Rich Dad Poor Dad</h2>
+            <h5>Robert Kiyosaki</h5>
+            <p>Rich Dad Poor Dad is a book written by Robert Kiyosaki that advocates the importance of financial literacy, financial independence, and building wealth through investing in assets, real estate, and owning businesses. The book contrasts the financial philosophies of Kiyosaki's "rich dad" (his friend's father) and "poor dad" (his biological father), highlighting the differences in their approaches to money and financial education.</p>
+            <button onclick="deleteBook(event)">Delete</button>
+        </div>
+    </div>
+    <div class="popup-overlay"></div>
+    <div class="popup-box">
+        <h2>Add Book</h2>
+        <form>
+            <input type=""text" id="title" placeholder="Title">
+            <input type="text" id="author" placeholder="Author">
+            <textarea id="description" placeholder="Description"></textarea>
+            <button id="add-book">Add</button>
+            <button id="cancel-popup">Cancel</button>
+        </form>
+    </div>
+
+    <button class="add-btn" id="add-popup-btn">+</button>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
